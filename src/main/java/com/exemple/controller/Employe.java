@@ -1,4 +1,4 @@
-package com.exemple.employe;
+package com.exemple.controller;
 
 import jakarta.persistence.*;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
